@@ -1,0 +1,15 @@
+body {
+  background-image: url('https://i.supaimg.com/0e0d5d30-c484-4146-b1fe-51a441580933/35098d6e-8c95-4113-91a8-4c812dda8bb7.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  margin: 0;
+}
+.botton{
+  color: white;
+  font-size: 210px;
+  margin-left: 300px;
+  margin-top: 1300px;
+  position: absolute;
+}

@@ -1,0 +1,92 @@
+/* CONFIGURAÇÕES GERAIS */
+body {
+    background-image: url('https://i.supaimg.com/0e0d5d30-c484-4146-b1fe-51a441580933/f9e230e7-579a-4823-abb3-59ae8c7718cb.jpg');
+    margin: 0;
+    padding: 0;
+    overflow-y: hidden; 
+    overflow-x: hidden; 
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/* MUNDO DO JOGO */
+.game-world {
+    position: relative;
+    width: 5000px; /* Extensão total do mapa */
+    height: 100vh;
+}
+
+/* ELEMENTOS DO CENÁRIO */
+.chão { 
+    position: absolute; 
+    bottom: 180px; 
+    left: 0; 
+    width: 150%; 
+    height: 150px; 
+    z-index: 2;
+}
+
+.pilar { 
+    position: absolute; 
+    bottom: 280px;  
+    width: 140px; 
+    height: auto; 
+    z-index: 4;
+}
+
+.porta { 
+    position: absolute; 
+    bottom: 120px; 
+    margin-left: -109px;
+    width: 180px; 
+    height: auto; 
+    z-index: 3;
+}
+
+/* POSIÇÕES DOS OBJETOS */
+.pilar-1 { bottom: 280px; left: 600px; }
+.pilar-2 { bottom: 280px; left: 1800px; }
+.porta-1 { bottom: 280px; left: 1100px; }
+.porta-2 { bottom: 280px; left: 2600px; }
+
+
+.personagem { 
+    position: absolute; 
+    bottom: 280px; 
+    width: 75px; 
+    height: auto;
+    left: 800px; 
+    transition: transform 0.1s linear; 
+    z-index: 10;
+}
+
+/* CONTROLES (FIXOS NA TELA) */
+.controles {
+    position: fixed;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+    z-index: 10000;
+    pointer-events: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+
+.controles img {
+    height: 65px;
+    width: auto;
+    pointer-events: auto;
+    cursor: pointer;
+    opacity: 0.9;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.botoes-esq {
+    display: flex;
+    gap: 15px;
+}
